@@ -1,5 +1,21 @@
 # Registro delle versioni
 
+## 5.0 — Revisione 1
+
+- Aggiornata la localizzazione alla LIVE `5.0.0` (*Alpha 5.0: New Horizons*), build `5.0.205.33738`, branch `sc-alpha-5.0.0`, change `13468618` (aggiornamento del 20/12/2026).
+- Portata la copertura a **94.907 chiavi**: 93.981 approvate manualmente, 636 integrazioni manuali prive di sorgente inglese, 114 non traducibili e 176 intenzionalmente vuote (**100,00% di copertura manuale**).
+- Rispetto alla 4.10.3-13220821: **3.703 chiavi aggiunte, 154 rimosse, 174 modificate e 91.030 invariate**. Tutte le **3.877 chiavi aggiunte o modificate** sono state revisionate in 6 lotti dedicati.
+- Principali contenuti tradotti e aggiornati:
+  - Nuovi toponimi procedurali Starchitect (1.417 chiavi mantenute in originale per compatibilità con mappe, coordinate e guide).
+  - Missioni e contratti di Nyx e del nuovo sistema di bacheche (`Local`, `Hockrow`, `EckhartSecurity`, `Adagio`, `Covalex`, `BitZeros`, `CB_URWG`, `Northrock`, `Vaughn`, `LingFamily`, `Shubin`, `FTL`, `Cornerstone`, `Headhunters`, `RedWind`, `BHG`, `MWCH01`, `MWPrologue`, `TheCollector`/Wikelo).
+  - Dialoghi di Tessa Banister (ICC), terminali Starchitect, bacheche contratti (`MB_*`), montacarichi, opzioni Telemetria di gioco e modalità cinema VR.
+  - Nuovi veicoli, moduli, livree, componenti, armi, fabbricatori e progetti (`BP_*`), più armature, tute, abbigliamento e merci (`Gatala Fungi`, `Lumborb Pod`, `Pouchweed`).
+  - Ripristinata e mantenuta la coerenza dei nomi canonici inglesi di luoghi, navi, livree, edizioni e fazioni secondo la guida stilistica.
+- Allineato l'installer al branch `sc-alpha-5.0.0` e change `13468618` (inclusi i fix della 4.10-R6 per il menu interattivo).
+- SHA-256 sorgente inglese: `2F95FAD1BAD4E2607015D470A1AEBD1A8F724D815CAB890E3A93BE056D914424`.
+- SHA-256 payload italiano: `62D2C20E84FEBBEA4992A54DDEAFC337169D3BF8EAD90CB507FCE6C4A0E625B4`.
+- SHA-256 installer: `9EAB428B3EAB3E478FB41FA54772848CCCAB3D7684F48BF6FF830BA5F9443F43`.
+
 ## 4.10 — Revisione 6
 
 - Corretto l'errore `'WindowsPath' object has no attribute 'strip'` quando si avvia l'installazione dal menu con `1` o con `Invio`.

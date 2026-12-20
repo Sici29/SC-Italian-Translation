@@ -1,6 +1,6 @@
 # Star Citizen — Traduzione Italiana Non Ufficiale
 
-Localizzazione italiana per **Star Citizen LIVE 4.10.3**, build **13220821**.
+Localizzazione italiana per **Star Citizen LIVE 5.0.0**, build **13468618**.
 
 Include un installer Windows standalone in un unico file con backup automatico, ripristino e gestione intelligente degli aggiornamenti.
 
@@ -15,13 +15,13 @@ Include un installer Windows standalone in un unico file con backup automatico, 
 Scarica l'eseguibile verificato più recente:  
 👉 [**Download Diretto (GitHub Releases)**](https://github.com/Sici29/SC-Italian-Translation/releases/latest)
 
-File: `StarCitizen_Traduzione_Italiana_4.10_R6.exe`
+File: `StarCitizen_Traduzione_Italiana_5.0_R1.exe`
 
 ### 2. Chiudi gioco e launcher
 Assicurati che **Star Citizen** e **RSI Launcher** siano completamente chiusi.
 
 ### 3. Avvia e installa
-Fai doppio clic su `StarCitizen_Traduzione_Italiana_4.10_R6.exe` e premi **Invio**.
+Fai doppio clic su `StarCitizen_Traduzione_Italiana_5.0_R1.exe` e premi **Invio**.
 
 L'installer si occuperà di tutto:
 - Rileva automaticamente la cartella `LIVE` del gioco;
@@ -35,10 +35,10 @@ Avvia normalmente il gioco da **RSI Launcher**!
 
 ## ✨ Caratteristiche Principali
 
-- **Catalogo completo:** 91.358 chiavi nella LIVE verificata, con dialoghi, missioni, interfaccia e descrizioni in italiano.
-- **Glossario Vincolante:** Più di 4.700 voci codificate per garantire coerenza terminologica assoluta tra veicoli, armi, equipaggiamento e interfacce.
+- **Catalogo completo:** 94.907 chiavi nella LIVE verificata, con dialoghi, missioni, interfaccia e descrizioni in italiano.
+- **Glossario Vincolante:** Oltre 4.800 voci codificate per garantire coerenza terminologica assoluta tra veicoli, armi, equipaggiamento e interfacce.
 - **Nomi riconoscibili nelle guide:** Le denominazioni inglesi di stazioni, luoghi, modelli, livree, equipaggiamenti ed eventi facilitano la ricerca nelle mappe e nelle guide.
-- **Verifica della build:** La R6 è verificata sulla LIVE 13220821. Per altre build l'installer confronta l'impronta del catalogo inglese. Se il catalogo differisce, il menu può proporre una modalità provvisoria con le chiavi note in italiano e quelle nuove in inglese.
+- **Verifica della build:** La 5.0-R1 è verificata sulla LIVE `5.0.0` (change `13468618`). Per altre build l'installer confronta l'impronta del catalogo inglese. Se il catalogo differisce, il menu può proporre una modalità provvisoria con le chiavi note in italiano e quelle nuove in inglese.
 - **Ripristino Sicuro (Rollback Atomico):** Puoi tornare alla lingua originale in qualsiasi momento tramite il menu dell'installer (opzione `2`), ripristinando fedelmente i file precedenti.
 - **Aggiornamento Automatico Integrato:** All'avvio, l'installer verifica su GitHub se esiste una nuova revisione e può aggiornarsi in un clic con convalida SHA-256 integrata.
 
@@ -92,19 +92,19 @@ Per preservare l'immersione, la compatibilità con le guide online e il corretto
 ## 🔍 Dettagli Tecnici e Stato Release
 
 <details>
-<summary><strong>Stato e Impronte SHA-256 (Release 4.10-R6)</strong></summary>
+<summary><strong>Stato e Impronte SHA-256 (Release 5.0-R1)</strong></summary>
 
-- **Versione Client LIVE verificata:** `4.10.201.48085` (branch `sc-alpha-4.10.0`, change `13220821`)
-- **Copertura del catalogo:** `91.358 / 91.358` chiavi
-- **Delta dalla R4:** 989 voci aggiornate per ripristinare i nomi inglesi. La build LIVE è la stessa.
-- **Stato editoriale:** 90.432 approvate, 636 integrazioni, 114 tecniche e 176 vuote
-- **Verifiche e QA:** 15 controlli dell'installer e prova con l'EXE su una LIVE simulata, comprese le scelte `1`, `Invio` e il ripristino dal menu.
+- **Versione Client LIVE verificata:** `5.0.205.33738` (branch `sc-alpha-5.0.0`, change `13468618`)
+- **Copertura del catalogo:** `94.907 / 94.907` chiavi
+- **Delta dalla 4.10.3-13220821:** 3.703 aggiunte, 154 rimosse, 174 modificate, 91.030 invariate (3.877 / 3.877 revisionate)
+- **Stato editoriale:** 93.981 approvate, 636 integrazioni, 114 tecniche e 176 vuote
+- **Verifiche e QA:** 7/7 test editoriali/tecnici, 15/15 controlli dell'installer e prova end-to-end dell'EXE su LIVE simulata (incluse scelte `1`, `Invio` e ripristino dal menu).
 
 | File | Dimensione | SHA-256 |
 | :--- | :--- | :--- |
-| **Sorgente LIVE inglese** | 10.700.162 B | `99113D762AAABEB1519458E6FDCA7B45610BCCE3C5E3ADFB795C79A96FCB7CEA` |
-| **Payload italiano** | 11.423.953 B | `243E2AF83A3D473F1492703B22F62ECD6ECE5251C7BDE0D70AA39CECA0D2613A` |
-| **Installer EXE (4.10-R6)** | 18.298.388 B | `C3FBCBB80472A4B713747D91760593CDDF253CA2266C5099A104A8BD6A146F00` |
+| **Sorgente LIVE inglese** | 11.304.293 B | `2F95FAD1BAD4E2607015D470A1AEBD1A8F724D815CAB890E3A93BE056D914424` |
+| **Payload italiano** | 12.063.281 B | `62D2C20E84FEBBEA4992A54DDEAFC337169D3BF8EAD90CB507FCE6C4A0E625B4` |
+| **Installer EXE (5.0-R1)** | 17.363.254 B | `9EAB428B3EAB3E478FB41FA54772848CCCAB3D7684F48BF6FF830BA5F9443F43` |
 
 </details>
 

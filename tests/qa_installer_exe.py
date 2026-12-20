@@ -12,7 +12,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 
-EXPECTED_PAYLOAD_SHA256 = "243E2AF83A3D473F1492703B22F62ECD6ECE5251C7BDE0D70AA39CECA0D2613A"
+EXPECTED_PAYLOAD_SHA256 = "62D2C20E84FEBBEA4992A54DDEAFC337169D3BF8EAD90CB507FCE6C4A0E625B4"
 TARGET_REL = Path("Data") / "Localization" / "italian_(italy)" / "global.ini"
 
 
@@ -58,9 +58,9 @@ def main() -> int:
         (game / "Data.p4k").write_bytes(b"sandbox")
         manifest = {
             "Data": {
-                "Branch": "sc-alpha-4.10.0",
-                "Version": "4.10.201.48085",
-                "RequestedP4ChangeNum": "13220821",
+                "Branch": "sc-alpha-5.0.0",
+                "Version": "5.0.205.33738",
+                "RequestedP4ChangeNum": "13468618",
                 "BuildDateStamp": "QA",
                 "BuildTimeStamp": "00:00:00",
             }
